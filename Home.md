@@ -5,7 +5,7 @@ _Home_
 # Table of contents
 
 * **[Installation](Installation).** Step-by-step guide for installing psychojs_testing and associated repos.
-  * **[Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server).** Setting up your own Selenium/Appium server if you need more than is provided out-of-the-box.
+  * [Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server)
 * **[Test script shorthands](wiki/Test-script-shorthands).** Shorthand command that compiles the PsychoJS library, deploys test experiments (insofar required), and runs the tests, all in one go.
 * **[Karma testing](wiki/Karma-testing).** Learn how to create a new unit/integration via Karma and run it. .
 * **[WebdriverIO testing](wiki/WebdriverIO-testing).** Learn how to create a new end-to-end test via WebdriverIO and run it.
