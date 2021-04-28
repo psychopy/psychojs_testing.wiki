@@ -6,7 +6,7 @@ _Home_
 
 ## [Installation](Installation)
 Step-by-step guide for installing psychojs_testing and associated repos.
-  * [Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server)
+  * **[Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server).** For if you'd like more than the server provided out-of-the-box.
 
 ## [Test script shorthands](wiki/Test-script-shorthands)
 Shorthand command that compiles the PsychoJS library, deploys test experiments (insofar required), and runs the tests, all in one go.
