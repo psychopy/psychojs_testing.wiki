@@ -3,7 +3,7 @@ _[Home](Home) - Karma testing_
 ***
 
 # Creating a Karma test
-Each Karma test should be in a separate subdirectory that contains two files: (for an example, see [tests/karma/karma_formattedString](https://github.com/tpronk/e2e_robot/tree/master/tests/karma/karma_formattedString)):
+Each Karma test should be in a separate subdirectory that contains two files: (for an example, see [scripts/karma/karma_formattedString](https://github.com/tpronk/e2e_robot/tree/master/scripts/karma/karma_formattedString)):
 1. A testscript that performs a set of tests of the PsychoJS library.
 3. A [test configuration file](Test-configuration-file) that describes your test.
 
@@ -14,18 +14,18 @@ Inside of your testscript, you've got the following features at your disposal:
 # Running a Karma test
 A Karma testrun can be started via the command below, with a set of [CLI options (or environment variables)](Testrun-CLI-options) for configuring the testrun. Additionally, there are a couple of CLI options provided by Karma itself. A handy one is `--no-single-run`, which keeps the browser window open, thus allowing you to debug your unit tests. For an overview of karma's CLI options, run: `karma start --help`
 
-`node tests/cli/runkarma.cjs start tests/shared/karma.conf.cjs`
+`node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs`
 
 # Examples
 ## Example 1
 Run all tests via a local testrunner.
 
-`node tests/cli/runkarma.cjs start tests/shared/karma.conf.cjs --server local --label *`
+`node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs --server local --label *`
 
 ## Example 2
 Run all tests via BrowserStack, on all platforms supported by BrowserStack, with branch having the value "thomas".
 
-`node tests/cli/runkarma.cjs start tests/shared/karma.conf.cjs --server bs --label * --branch thomas --platform *`
+`node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs --server bs --label * --branch thomas --platform *`
 
 ## Example 3
 Run a Karma test with the following settings:
@@ -36,7 +36,7 @@ Run a Karma test with the following settings:
 * Use test1 as name for the testrun
 * Upload the testlogs to the PsychoPy staging server, where they will be available at `https://staging.psychopy.org/report/<branch>/test1/e2e_img`
 
-`node tests/cli/runkarma.cjs start tests/shared/karma.conf.cjs --server bs --label unit_randomization --branch thomas --platform *Windows*10* --testrun test1 --uploadReport`
+`node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs --server bs --label unit_randomization --branch thomas --platform *Windows*10* --testrun test1 --uploadReport`
 
 
 # Issues and notes
