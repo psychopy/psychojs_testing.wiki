@@ -1,0 +1,27 @@
+_[Home](Home) - Sitemap_
+
+***
+
+* [Karma testing](wiki/Karma-testing)
+* [WebdriverIO testing](wiki/WebdriverIO-testing)
+  * [Compiling the test experiments from psyexp to JS](Compiling-the-test-experiments-from-psyexp-to-JS)
+  * [Deploying the test experiments with a PsychoJS build](Deploying-the-test-experiments-with-a-PsychoJS-build)
+  * [Creating a new WebdriverIO test](Creating-a-new-WebdriverIO-test)
+    * [Creating a new test experiment](Creating-a-new-test-experiment)
+    * [Creating a new test bot](Creating-a-new-test-bot)
+    * [Using SharedBehaviors](Using-SharedBehaviors)
+    * [Using custom browser commands](Using-custom-browser-commands)
+    * [Visual regression testing of screenshots](Visual-regression-testing-of-screenshots)
+  * [Running WebdriverIO tests](Running-WebdriverIO-tests)
+    * [Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server)
+    * [Starting an WebdriverIO testrun](Starting-an-WebdriverIO-testrun)
+    * [Overview of WebdriverIO tests](Overview-of-WebdriverIO-tests)
+  * [Technology and design of PsychoJS WebdriverIO tests](Technology-and-design-of-PsychoJS-WebdriverIO-tests)
+* [Test organization](Test-organization)
+  * [Test configuration file](Test-configuration-file)
+  * [Platform naming scheme](Platform-naming-scheme)
+  * [Platform subset list](Platform-subset-list)
+  * [Organization of test logs](Organization-of-test-logs)
+* [Github Workflows](Github-Workflows)
+* [Test script shorthands](Test-script-shorthands)
+* [Overview of tests](Overview-of-tests)

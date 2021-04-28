@@ -1,0 +1,29 @@
+_[Home](Home) - Test script shorthands_
+
+***
+
+# Overview
+The command below compiles the PsychoJS library, deploy test experiments (insofar required), and run the tests, all in one go. It can be configured via [Testrun CLI options](Testrun-CLI-options). 
+
+`node test.cjs`
+
+# Steps executed
+1. Compile the PsychoJS library: `npm run build:css && npm run build:js`
+2. Perform any Karma tests that match the `label` CLI option.
+3. Deploy test experiments for any WebdriverIO tests that match the `label` CLI option.
+4. Perform any WebdriverIO tests that match the `label` CLI option.
+
+# Examples
+## Example 1
+Run a test with the following settings:
+* Compile the PsychoJS library
+* Deploy the test-experiments that match the label "all" to the stager
+* User BrowserStack as Selenium/Appium server
+* Using the stager as web-server (with experiments hosted at the URL `https://staging.psychopy.org/experiments/html/<branch>/{{experiment}}`)
+* Run tests that matcht the label "all"
+* Use thomas as name for the branch
+* Run the tests on each platform that is part of the platform subset
+* Upload the testlogs to the PsychoPy staging server, where they will be available at `https://staging.psychopy.org/report/<branch>/all/all`
+
+`node test.cjs --label all --platform * --subset --server bs --branch thomas --url stager --uploadExperiments`
+
