@@ -3,7 +3,7 @@ _[Home](Home) - [WebdriverIO testing](WebdriverIO-testing) - [Running WebdriverI
 ***
 
 # Setting up a local Selenium server
-Installation of the PsychoJS repo comes with a [Selenium Standalone service](https://webdriver.io/docs/selenium-standalone-service.html) that includes drivers for Chrome and Firefox. However, you might need to update `./test/wdio.conf.js` to have the driver version numbers match the versions of Chrome and Firefox that are installed on your device. Installing drivers for Safari and Edge requires some manual steps, which are outlined below.
+Installation of the PsychoJS repo comes with a [Selenium Standalone service](https://webdriver.io/docs/selenium-standalone-service.html) that includes drivers for Chrome and Firefox. However, you might need to update `./scripts/shared/wdio.conf.js` to have the driver version numbers match the versions of Chrome and Firefox that are installed on your device. Installing drivers for Safari and Edge requires some manual steps, which are outlined below.
 
 ## Installing a Safari driver
 Note that Safari is not supported by the Selenium Standalone Service. For Safari, see explanation on how to enable its webdriver [here](https://developer.apple.com/documentation/webkit/testing_with_webdriver_in_safari#overview). 
