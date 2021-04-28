@@ -14,13 +14,23 @@ This is required for both Karma and WebdriverIO tests.
 
 ## Install PsychoPy
 This is required for compiling test-experiments to PsychoJS, which you'll need if you've developed your own WebdriverIO test:
-* Clone and install the [PsychoPy repo](https://github.com/psychopy/psychopy). 
-* Create an environment variable PSYCHOPY_PATH that points to the directory you cloned PsychoPy into. 
+1. Clone and install the [PsychoPy repo](https://github.com/psychopy/psychopy). 
+2. Create an environment variable PSYCHOPY_PATH that points to the directory you cloned PsychoPy into. 
 
 ## Install a local webserver
 To perform a WebDriverIO (end-to-end) test, you'll need to host the experiments on a web-server. The easiest approach is setting up a local webserver:
-* Install a web-server, such as [WampServer](https://en.wikipedia.org/wiki/WampServer) for Windows (2do: guides for MacOS and Linux)
-* Set up an alias from `http://localhost/psychojs` to the directory `deployed_experiments` in your clone of the psychojs_testing repo (for example `/my_repos/psychojs_testing/deployed_experiments`
+1. Install a web-server, such as [WampServer](https://en.wikipedia.org/wiki/WampServer) for Windows (2do: guides for MacOS and Linux)
+2. Set up an alias from `http://localhost/psychojs` to the directory `deployed_experiments` in your clone of the psychojs_testing repo (for example `/my_repos/psychojs_testing/deployed_experiments`
 
 ## Set up a Selenium/Appium server
 To perform a WebDriverIO (end-to-end) test, you'll need a Selenium/Appium server. Installation of the psychojs_testing comes with a built-in [Selenium Standalone service](https://webdriver.io/docs/selenium-standalone-service.html) that includes drivers for Chrome and Firefox. If this doesn't work out-of-the-box, or if you'd like to test on on Edge and Safari as well, see [Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server).
+
+# Additional steps for core team members
+If you're part of the PsychoPy/PsychoJS core team, you can deploy your experiments to a staging server and run tests via [BrowserStack](https://www.browserstack.com/). To achieve this, set up the environment variables below, which should be provided by your local coordinator.
+
+## Staging server
+You'll need the environment variables STAGING_PORT, STAGING_USERNAME, and STAGING_PASSWORD.
+
+## BrowserStack
+1. Store your Browserstack username in an environment variable named BROWSERSTACK_USER 
+2. Store your Browserstack Automate access key (found on [this page](https://www.browserstack.com/accounts/settings) in an environment variable named BROWSERSTACK_ACCESSKEY
