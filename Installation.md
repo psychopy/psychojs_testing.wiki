@@ -1,4 +1,4 @@
-Below is a step-by-step guide on installing psychojs_testing in two parts:
+
 
 # General Installation
 The steps below are for any developer that would like to run tests of psychojs and/or create new tests.
