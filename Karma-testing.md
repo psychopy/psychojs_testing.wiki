@@ -1,6 +1,7 @@
 _[Home](Home) - Karma testing_
 
 ***
+
 # Creating a Karma test
 Each Karma test should be in a separate subdirectory that contains two files: (for an example, see [tests/karma/karma_formattedString](https://github.com/tpronk/e2e_robot/tree/master/tests/karma/karma_formattedString)):
 1. A testscript that performs a set of tests of the PsychoJS library.
