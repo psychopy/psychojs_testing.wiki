@@ -1,4 +1,6 @@
+_[Home](Home) - Installation_
 
+***
 
 # General Installation
 The steps below are for any developer that would like to run tests of psychojs and/or create new tests.
