@@ -24,7 +24,9 @@ Run a test with the following settings:
 `node test.cjs --label wdio_img --server local --url local`
 
 ## Example 2
-Run a test with the following settings (note this test requires features only available to the PsychoPy/PsychoJS team):
+*Note this test requires features only available to the PsychoPy/PsychoJS team*
+
+Run a test with the following settings:
 * Compile the PsychoJS library
 * Deploy the test-experiments that match the label "all" to the stager
 * Use BrowserStack as Selenium/Appium server
