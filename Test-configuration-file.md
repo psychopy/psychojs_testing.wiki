@@ -1,7 +1,7 @@
 _[Home](Home) - [Test organization](Home#test-organization) - Test configuration file_
 
 ***
-The test configuration file describes a single Karma or WebdriverIO test. It is a file named `testconfig.json` that should be in the same directory as your testscript (and test-experiment) is at. To get started, see this existing test: [tests/wdio_img](../tree/master/tests/wdio/wdio_img)
+The test configuration file describes a single Karma or WebdriverIO test. It is a file named `testconfig.json` that should be in the same directory as your testscript (and test-experiment) is at. To get started, see this existing test: [tests/wdio_img](../tree/master/tests/wdio_img)
 
 The table below shows the properties of a test configuration file. The table has the following columns:
 * **Name.** Name of CLI option
