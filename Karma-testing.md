@@ -3,7 +3,7 @@ _[Home](Home) - Karma testing_
 ***
 
 # Creating a Karma test
-Each Karma test should be in a separate subdirectory that contains two files:
+Each Karma test should be in a separate subdirectory of `./tests/` that contains two files:
 1. A testscript that performs a set of tests of the PsychoJS library.
 3. A [test configuration file](Test-configuration-file) that describes your test.
 
