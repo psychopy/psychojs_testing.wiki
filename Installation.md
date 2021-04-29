@@ -25,7 +25,7 @@ To perform a WebDriverIO (end-to-end) test, you'll need to host the experiments 
 2. Set up an alias from `http://localhost/psychojs` to the directory `deployed_experiments` in your clone of the psychojs_testing repo (for example `/my_repos/psychojs_testing/deployed_experiments`
 
 ## Set up a Selenium/Appium server
-To perform a WebDriverIO (end-to-end) test, you'll need a Selenium/Appium server. Installation of the psychojs_testing comes with a built-in [Selenium Standalone service](https://webdriver.io/docs/selenium-standalone-service.html) that includes drivers for Chrome and Firefox. If this doesn't work out-of-the-box, or if you'd like to test on on Edge and Safari as well, see [Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server).
+To perform a WebDriverIO (end-to-end) test, you'll need a Selenium/Appium server. Installation of the psychojs_testing comes with a built-in [Selenium Standalone service](https://webdriver.io/docs/selenium-standalone-service.html) that includes drivers for Chrome and Firefox. If this doesn't work out-of-the-box, or if you'd like to test on Edge and Safari as well, see [Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server).
 
 # Additional steps for core team members
 If you're part of the PsychoPy/PsychoJS core team, you can deploy your experiments to a staging server and run tests via [BrowserStack](https://www.browserstack.com/). To achieve this, set up the environment variables below, which should be provided by your local coordinator.
