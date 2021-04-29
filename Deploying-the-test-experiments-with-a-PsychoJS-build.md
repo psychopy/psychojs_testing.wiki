@@ -1,4 +1,4 @@
-_[Home](Home) - [WebdriverIO testing](WebdriverIO-testing) - Deploying the test experiments with a PsychoJS build_
+_[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing) - Deploying the test experiments with a PsychoJS build_
 
 ***
 
