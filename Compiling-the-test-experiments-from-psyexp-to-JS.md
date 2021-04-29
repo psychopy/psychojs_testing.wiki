@@ -1,4 +1,4 @@
-_[Home](Home) - [WebdriverIO testing](WebdriverIO-testing) - Compiling the test experiments from psyexp to JS_
+_[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing)- Compiling the test experiments from psyexp to JS_
 
 ***
 
