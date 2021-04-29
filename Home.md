@@ -28,12 +28,11 @@ Learn how to create a new end-to-end test via WebdriverIO and run it.
 * **[Technology and design of PsychoJS WebdriverIO tests](Technology-and-design-of-PsychoJS-WebdriverIO-tests).** Learn about the nuts and bolts of using WebdriverIO to test PsychoJS.
 
 ## [Test organization](wiki/Test-organization)
-About naming schemes of CLI options, platforms and test logs.
-  * [Testrun CLI options](Testrun-CLI-options)
-  * [Test configuration file](Test-configuration-file)
-  * [Platform naming scheme](Platform-naming-scheme)
-  * [Platform subset list](Platform-subset-list)
-  * [Organization of test logs](Organization-of-test-logs)
+* **[Testrun CLI options](Testrun-CLI-options).** How to configure a Karma/WebdriverIO testrun
+* **[Test configuration file](Test-configuration-file).** How a test is described
+* **[Platform naming scheme](Platform-naming-scheme).** How to specify a particular platform to run your tests on
+* **[Platform subset list](Platform-subset-list).** A list of platforms for a shortened test (`--subset`)
+* **[Organization of test logs](Organization-of-test-logs).** How the test logs are structured
 
 ## [Github Workflows](wiki/Github-Workflows)
 About running tests via GitHub virtual machines.
