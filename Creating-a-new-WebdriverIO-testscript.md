@@ -3,7 +3,7 @@ _[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing) - [Creating a ne
 ***
 
 # General guidelines
-To get started, see this existing test: [tests/wdio/wdio_img](../tree/master/tests/wdio_img)
+To get started, see this existing test: [tests/wdio_img](../tree/master/tests/wdio_img)
 * Give your testscript the same name as your test experiment, for example `e2e_img.cjs`
 * Save your testscript in same directory as where your test experiment is: `./test/tests_e2e`
 * Have your testscript import `../shared/SharedBehaviors.cjs`
