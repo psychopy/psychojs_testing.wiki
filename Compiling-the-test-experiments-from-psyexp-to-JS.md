@@ -12,6 +12,6 @@ To compile an experiment from psyexp to JS, run the following command::
 # Examples
 
 ## Example 1
-Only compile the experiments associated with the label `wdio_img`
+Compile the experiments associated with the label `wdio_img`
 
 `node scripts/cli/compileExperiments.cjs --label wdio_img`
