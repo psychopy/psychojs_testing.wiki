@@ -1,4 +1,4 @@
-_[Home](Home) - [WebdriverIO testing](WebdriverIO-testing) - Technology and design of PsychoJS WebdriverIO tests_
+_[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing) - Technology and design of PsychoJS WebdriverIO tests_
 
 ***
 
