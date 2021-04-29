@@ -10,7 +10,7 @@ When the PsychoJS code base is changed and rebuilt, the test experiments need to
 * The script will look for experiments that have been [compiled from psyexp to JS](Compiling-the-test-experiments-from-psyexp-to-JS) in the directory `./compiled_experiments/`
 * The deployed experiments will be stored in `./deployed_experiments`
 * To deploy experiments that are associated with a particular label, specify a value for the [label CLI option](Testrun-CLI-options]
-* To upload the deployed experiments to the PsychoPy stager add the CLI option `--uploadExperiments` and specify a value for the [`--branch` CLI option](Testrun-CLI-options). The experiments will be uploaded to `https://staging.psychopy.org/experiments/html/<branch>`. *Note this requires features only available to the PsychoPy/PsychoJS team* 
+* To upload the deployed experiments to the PsychoPy stager add the CLI option `--uploadExperiments` and specify a value for the [`--branch` CLI option](Testrun-CLI-options). The experiments will be uploaded to `https://staging.psychopy.org/experiments/<branch>`. *Note this requires features only available to the PsychoPy/PsychoJS team* 
 
 # Examples
 
@@ -22,6 +22,6 @@ Deploy the experiments associated with the label `wdio_img`.
 ## Example 2
 *This example requires features only available to the PsychoPy/PsychoJS team* 
 
-Deploy the experiments associated with the label `wdio_img` to `https://staging.psychopy.org/experiments/html/thomas/`.
+Deploy the experiments associated with the label `wdio_img` to `https://staging.psychopy.org/experiments/thomas/`.
 
 `node scripts/cli/deployExperiments.cjs --label wdio_img --uploadExperiments --branch thomas`
