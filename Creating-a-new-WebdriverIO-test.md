@@ -1,4 +1,4 @@
-_[Home](Home) - [WebdriverIO testing](WebdriverIO-testing) - Creating a new WebdriverIO test_
+_[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing) - Creating a new WebdriverIO test_
 
 ***
 Each WebdriverIO test should be in a separate subdirectory that contains at least three files (for an example, see [tests/wdio_img](../tree/master/tests/wdio_img)):
