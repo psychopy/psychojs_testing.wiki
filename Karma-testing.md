@@ -14,22 +14,26 @@ Inside of your testscript, you've got the following features at your disposal:
 For an example see [tests/karma_formattedString](../tree/master/tests/karma_formattedString).
 
 # Running a Karma test
-A Karma testrun can be started via the command below, with a set of [CLI options (or environment variables)](Testrun-CLI-options) for configuring the testrun. Additionally, there are a couple of CLI options provided by Karma itself. A handy one is `--no-single-run`, which keeps the browser window open, thus allowing you to debug your unit tests. For an overview of karma's CLI options, run: `karma start --help`
+A Karma testrun can be started via the command below, with a set of [CLI options (or environment variables)](Testrun-CLI-options) for configuring the testrun. Additionally, there are a couple of CLI options provided by Karma itself. A handy one is `--no-single-run`, which keeps the browser window open, thus allowing you to debug your unit tests. For an overview of Karma's CLI options, run: `karma start --help`
 
 `node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs`
 
 # Examples
 ## Example 1
-Run all tests via a local testrunner.
+Run all Karma tests via a local testrunner. Note that when you're using the bash shell, you'll need to escape the star wildcard (`\*`)
 
 `node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs --server local --label *`
 
 ## Example 2
+*Note this test requires features only available to the PsychoPy/PsychoJS team* 
+
 Run all tests via BrowserStack, on all platforms supported by BrowserStack, with branch having the value "thomas".
 
 `node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs --server bs --label * --branch thomas --platform *`
 
 ## Example 3
+*Note this test requires features only available to the PsychoPy/PsychoJS team*
+
 Run a Karma test with the following settings:
 * Via BrowserStack
 * All tests labeled unit_randomization
