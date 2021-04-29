@@ -1,4 +1,4 @@
-_[Home](Home) - [WebdriverIO testing](WebdriverIO-testing) - [Creating a new WebdriverIO test](Creating-a-new-WebdriverIO-test) - Creating a new test experiment_
+_[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing) - [Creating a new WebdriverIO test](Creating-a-new-WebdriverIO-test) - Creating a new test experiment_
 
 ***
 
@@ -15,10 +15,7 @@ To get started, see this existing test: [tests/wdio/wdio_img](https://github.com
 * Any graphics that you'd like to check via a visual regression test should be surrounded by a red rectangle; give it fill color `$[1,-1,-1]`
 
 # Compiling your test experiment from psyexp to JS
-You can compile your experiment via the PsychoPy Builder. For bulk compilation of multiple experiments, see [Compiling the test experiments from psyexp to JS](Compiling-the-test-experiments-from-psyexp-to-JS)
+You can compile your experiment via the PsychoPy Builder. For bulk compilation of multiple experiments, see [Compiling the test experiments from psyexp to JS](Compiling-the-test-experiments-from-psyexp-to-JS).
 
 # Deploying your test experiment
-You've got three options for deploying your experiment:
-* **Local webserver.** See the `--url local` [CLI option](Testrun-CLI-options)
-* **Pavlovia** See the `--url pavlovia` [CLI option](Testrun-CLI-options)
-* **PsychoPy Stager** See the `--url stager` [CLI option](Testrun-CLI-options)
+For deploying your experiment with a build of the PsychoJS library, see [Deploying the test experiments with a PsychoJS build](Deploying-the-test-experiments-with-a-PsychoJS-build).
