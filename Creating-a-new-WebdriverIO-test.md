@@ -10,5 +10,3 @@ The PsychoJS testing framework adds some features to make it easier to test Psyc
 * [Using SharedBehaviors](Using-SharedBehaviors)
 * [Using custom browser commands](Using-custom-browser-commands)
 * [Visual regression testing of screenshots](Visual-regression-testing-of-screenshots)
-
-Once your WebdriverIO test is ready, you can add it to our test batch. See [Overview of WebdriverIO tests](Overview-of-WebdriverIO-tests)
