@@ -25,14 +25,14 @@ Run all Karma tests via a local testrunner. Note that when you're using the bash
 `node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs --server local --label *`
 
 ## Example 2
-*Note this test requires features only available to the PsychoPy/PsychoJS team* 
+*This example requires features only available to the PsychoPy/PsychoJS team* 
 
 Run all tests via BrowserStack, on all platforms supported by BrowserStack, with branch having the value "thomas".
 
 `node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs --server bs --label * --branch thomas --platform *`
 
 ## Example 3
-*Note this test requires features only available to the PsychoPy/PsychoJS team*
+*This example requires features only available to the PsychoPy/PsychoJS team* 
 
 Run a Karma test with the following settings:
 * Via BrowserStack
