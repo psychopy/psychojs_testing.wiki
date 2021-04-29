@@ -1,7 +1,7 @@
 _[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing) - [Creating a new WebdriverIO test](Creating-a-new-WebdriverIO-test) - Using custom browser commands_
 
 ***
-The configuration file in `tests/shared/wdio.conf.cjs` adds a couple of custom commands of the browser object. The most important of these are described below.
+The configuration file in `scripts/shared/wdio.conf.cjs` adds a couple of custom commands of the browser object. The most important of these are described below.
 
 # Constructing the test experiment URL
 * `browser.getExperimentUrl()` Constructs the test experiment URL based on the testrun `--url` [CLI option](Testrun-CLI-options)
