@@ -1,4 +1,4 @@
-_[Home](Home) - [WebdriverIO testing](WebdriverIO-testing) - [Creating a new WebdriverIO test](Creating-a-new-WebdriverIO-test) - Using custom browser commands_
+_[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing) - [Creating a new WebdriverIO test](Creating-a-new-WebdriverIO-test) - Using custom browser commands_
 
 ***
 The configuration file in `tests/shared/wdio.conf.cjs` adds a couple of custom commands of the browser object. The most important of these are described below.
