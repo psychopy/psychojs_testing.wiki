@@ -1,1 +1,1 @@
-[🔍 Search this wiki](https://github.com/tpronk/e2e_robot/search?q=PsychoJS+in%3Awikie&type=wikis) | [⛯ Sitemap](Sitemap)
+[🔍 Search this wiki](https://github.com/tpronk/e2e_robot/search?q=PsychoJS+in%3Awikie&type=wikis) | [☎ Report an issue](../issues)
