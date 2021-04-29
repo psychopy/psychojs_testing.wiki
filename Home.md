@@ -13,7 +13,7 @@ Shorthand command that compiles the PsychoJS library, deploys test experiments (
 ## [Karma testing](wiki/Karma-testing)
 Learn how to create a new unit/integration via Karma and run it.
 
-## [WebdriverIO testing](wiki/WebdriverIO-testing)
+## WebdriverIO testing
 WebdriverIO testing of PsychoJS consists of robots operating web-browsers to participate in test experiments. Below you can find guides for different WebdriverIO-related tasks.
 * **[Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server).** If you'd like more than the server provided out-of-the-box.
 * **[Creating a new WebdriverIO test](Creating-a-new-WebdriverIO-test).** Introduces the basics.
@@ -27,7 +27,7 @@ WebdriverIO testing of PsychoJS consists of robots operating web-browsers to par
 * **[Running WebdriverIO tests](Running-WebdriverIO-tests).** How to run a WebdriverIO test
 * **[Technology and design of PsychoJS WebdriverIO tests](Technology-and-design-of-PsychoJS-WebdriverIO-tests).** Learn about the nuts and bolts of using WebdriverIO to test PsychoJS.
 
-## [Test organization](wiki/Test-organization)
+## Test organization
 * **[Testrun CLI options](Testrun-CLI-options).** How to configure a Karma/WebdriverIO testrun
 * **[Test configuration file](Test-configuration-file).** How a test is described
 * **[Platform naming scheme](Platform-naming-scheme).** How to specify a particular platform to run your tests on
