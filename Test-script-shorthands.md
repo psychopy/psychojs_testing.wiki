@@ -3,12 +3,12 @@ _[Home](Home) - Test script shorthands_
 ***
 
 # Overview
-The command below compiles the PsychoJS library, deploy test experiments (insofar required), and run the tests, all in one go. It can be configured via [Testrun CLI options](Testrun-CLI-options). 
+The command below compiles the PsychoJS library, deploy test experiments (insofar required), and run the tests, all in one go. It can be configured via [Testrun CLI options](Testrun-CLI-options) as well as [`--uploadExperiments`](Deploying-the-test-experiments-with-a-PsychoJS-build).
 
 `node test.cjs`
 
 # Steps executed
-1. Compile the PsychoJS library: `npm run build:css && npm run build:js`
+1. Build the PsychoJS library: `npm run build:css && npm run build:js`
 2. Perform any Karma tests that match the `label` CLI option.
 3. Deploy test experiments for any WebdriverIO tests that match the `label` CLI option.
 4. Perform any WebdriverIO tests that match the `label` CLI option.
@@ -17,8 +17,17 @@ The command below compiles the PsychoJS library, deploy test experiments (insofa
 ## Example 1
 Run a test with the following settings:
 * Compile the PsychoJS library
+* Deploy the test-experiments that match the label "wdio_img" to the stager
+* Use the local Selenium sever
+* Use the local web-server
+
+`node test.cjs --label wdio_img --server local --url local`
+
+## Example 2
+Run a test with the following settings (note this test requires features only available to the PsychoPy/PsychoJS team):
+* Compile the PsychoJS library
 * Deploy the test-experiments that match the label "all" to the stager
-* User BrowserStack as Selenium/Appium server
+* Use BrowserStack as Selenium/Appium server
 * Using the stager as web-server (with experiments hosted at the URL `https://staging.psychopy.org/experiments/html/<branch>/{{experiment}}`)
 * Run tests that matcht the label "all"
 * Use thomas as name for the branch
