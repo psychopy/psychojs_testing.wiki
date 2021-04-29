@@ -23,6 +23,10 @@ Run a test with the following settings:
 
 `node test.cjs --server local --url local --label wdio_img `
 
+This use case also has a "super-shorthand command":
+
+`npm start karma_formattedString`
+
 ## Example 2
 *Note this test requires features only available to the PsychoPy/PsychoJS team*
 
