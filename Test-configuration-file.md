@@ -1,4 +1,4 @@
-_[Home](Home) - [Test organization](Test-organization) - Test configuration file_
+_[Home](Home) - [Test organization](Home#test-organization) - Test configuration file_
 
 ***
 The test configuration file describes a single Karma or WebdriverIO test. It is a file named `testconfig.json` that should be in the same directory as your testscript (and test-experiment) is at. To get started, see this existing test: [tests/wdio/wdio_img](https://github.com/tpronk/e2e_robot/tree/master/tests/wdio/wdio_img)
