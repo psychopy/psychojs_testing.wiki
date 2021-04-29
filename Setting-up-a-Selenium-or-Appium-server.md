@@ -1,4 +1,4 @@
-_[Home](Home) - [WebdriverIO testing](WebdriverIO-testing) - Setting up a Selenium or Appium server_
+_[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing) - Setting up a Selenium or Appium server_
 
 ***
 
