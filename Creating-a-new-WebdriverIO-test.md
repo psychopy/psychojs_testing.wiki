@@ -1,7 +1,7 @@
 _[Home](Home) - [WebdriverIO testing](WebdriverIO-testing) - Creating a new WebdriverIO test_
 
 ***
-Each WebdriverIO test should be in a separate subdirectory that contains at least three files (for an example, see [tests/wdio/wdio_img](https://github.com/tpronk/e2e_robot/tree/master/tests/wdio/wdio_img)):
+Each WebdriverIO test should be in a separate subdirectory that contains at least three files (for an example, see [tests/wdio_img](../tree/master/tests/wdio_img)):
 1. A PsychoPy test experiment. See [Creating a new test experiment](Creating-a-new-test-experiment)
 2. A testscript that takes part in your test experiment. See [Creating a new WebdriverIO testscript](Creating-a-new-WebdriverIO-testscript)
 3. A [test configuration file](Test-configuration-file) that describes your test.
