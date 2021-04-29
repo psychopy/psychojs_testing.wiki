@@ -9,7 +9,7 @@ When the PsychoJS code base is changed and rebuilt, the test experiments need to
 
 * The script will look for experiments that have been [compiled from psyexp to JS](Compiling-the-test-experiments-from-psyexp-to-JS) in the directory `./tests/staging/`
 * To only deploy experiments that are associated with a particular label, specify a value for the [label CLI option](Testrun-CLI-options]
-* To upload the deployed experiments to the PsychoPy stager add the CLI option `--uploadExperiments` and specify a value for the [branch CLI option](Testrun-CLI-options]. The experiments will be uploaded to `https://staging.psychopy.org/experiments/html/<branch>`. Uploading to the PsychoPy stager requires the environment variables STAGING_PORT, STAGING_USERNAME, and STAGING_PASSWORD, having the correct values.
+* To upload the deployed experiments to the PsychoPy stager add the CLI option `--uploadExperiments` and specify a value for the [`--branch` CLI option](Testrun-CLI-options). The experiments will be uploaded to `https://staging.psychopy.org/experiments/html/<branch>`. Uploading to the PsychoPy stager requires the environment variables STAGING_PORT, STAGING_USERNAME, and STAGING_PASSWORD, having the correct values.
 
 # Examples
 
