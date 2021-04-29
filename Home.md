@@ -14,7 +14,7 @@ Shorthand command that compiles the PsychoJS library, deploys test experiments (
 Learn how to create a new unit/integration via Karma and run it.
 
 ## [WebdriverIO testing](wiki/WebdriverIO-testing)
-Learn how to create a new end-to-end test via WebdriverIO and run it.
+WebdriverIO testing of PsychoJS consists of robots operating web-browsers to participate in test experiments. Below you can find guides for different WebdriverIO-related tasks.
 * **[Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server).** If you'd like more than the server provided out-of-the-box.
 * **[Compiling the test experiments from psyexp to JS](Compiling-the-test-experiments-from-psyexp-to-JS).** This is similar to exporting an experiment to HTML from within the PsychoPy builder, but then automated.
 * **[Deploying the test experiments with a PsychoJS build](Deploying-the-test-experiments-with-a-PsychoJS-build).** Takes a test-experiment in JS format, adds the PsychoJS library, and creates an index.html.
