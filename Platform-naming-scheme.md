@@ -1,4 +1,4 @@
-_[Home](Home) - [Test organization](Test-organization) - Platform naming scheme_
+_[Home](Home) - [Test organization](Home#test-organization)- Platform naming scheme_
 
 ***
 
