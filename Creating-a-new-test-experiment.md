@@ -3,7 +3,7 @@ _[Home](Home) - [WebdriverIO testing](Home#webdriverio-testing) - [Creating a ne
 ***
 
 # General guidelines
-To get started, see this existing test: [tests/wdio/wdio_img](https://github.com/tpronk/e2e_robot/tree/master/tests/wdio/wdio_img)
+To get started, see this existing test: [tests/wdio/wdio_img](../tree/master/tests/wdio_img)
 * Create your experiment via the PsychoPy Builder
 * Pick a name for your experiment that starts with "wdio_", for example "wdio_img"
 * Use the same name for the directory that contains your test experiment
