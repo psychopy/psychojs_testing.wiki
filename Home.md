@@ -20,7 +20,7 @@ Learn how to create a new end-to-end test via WebdriverIO and run it.
 * **[Deploying the test experiments with a PsychoJS build](Deploying-the-test-experiments-with-a-PsychoJS-build).** Takes a test-experiment in JS format, adds the PsychoJS library, and creates an index.html.
 * **[Creating a new WebdriverIO test](Creating-a-new-WebdriverIO-test).** Introduces the basics.
   * **[Creating a new test experiment](Creating-a-new-test-experiment).** How your test-experiment should look like.
-  * **[Creating a new WebdriverIO testscript](Creating-a-new-WebdriverIO-testscript). ** A testscript acts like a "robot" that takes part in your test experiment.
+  * **[Creating a new WebdriverIO testscript](Creating-a-new-WebdriverIO-testscript).** A testscript acts like a "robot" that takes part in your test experiment.
   * **[Using SharedBehaviors](Using-SharedBehaviors).** These are a set of behaviors commonly needed to test a PsychoJS experiment. 
   * **[Using custom browser commands](Using-custom-browser-commands).** These a couple of custom commands of the browser object.
   * **[Visual regression testing of screenshots](Visual-regression-testing-of-screenshots).** For checking whether visual stimuli look as you'd expect.
