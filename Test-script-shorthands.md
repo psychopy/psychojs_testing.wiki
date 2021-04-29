@@ -30,11 +30,12 @@ Run a test with the following settings:
 * Compile the PsychoJS library
 * Deploy the test-experiments that match the label "all" to the stager
 * Use BrowserStack as Selenium/Appium server
-* Using the stager as web-server (with experiments hosted at the URL `https://staging.psychopy.org/experiments/html/<branch>/{{experiment}}`)
-* Run tests that matcht the label "all"
+* Use the stager as web-server (with experiments hosted at the URL `https://staging.psychopy.org/experiments/<branch>/{{experiment}}`)
+* Run tests that match the label "all"
 * Use thomas as name for the branch
+* Use my_testrun as name for the testrun
 * Run the tests on each platform that is part of the platform subset
-* Upload the testlogs to the PsychoPy staging server, where they will be available at `https://staging.psychopy.org/report/<branch>/all/all`
+* Upload the testlogs to the PsychoPy staging server, where they will be available at `https://staging.psychopy.org/report_wdio/thomas/my_testrun/` and `https://staging.psychopy.org/report_karma/thomas/my_testrun/`
 
-`node test.cjs --label all --platform * --subset --server bs --branch thomas --url stager --uploadExperiments`
+`node test.cjs --label all --platform * --subset --server bs --branch thomas --testrun my_testrun --url stager --uploadExperiments --uploadResults`
 
