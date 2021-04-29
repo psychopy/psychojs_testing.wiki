@@ -17,7 +17,7 @@ Learn how to create a new unit/integration via Karma and run it.
 Learn how to create a new end-to-end test via WebdriverIO and run it.
 * **[Setting up a Selenium or Appium server](Setting-up-a-Selenium-or-Appium-server).** If you'd like more than the server provided out-of-the-box.
 * **[Compiling the test experiments from psyexp to JS](Compiling-the-test-experiments-from-psyexp-to-JS).** This is similar to exporting an experiment to HTML from within the PsychoPy builder, but then automated.
-* [Deploying the test experiments with a PsychoJS build](Deploying-the-test-experiments-with-a-PsychoJS-build)
+* **[Deploying the test experiments with a PsychoJS build](Deploying-the-test-experiments-with-a-PsychoJS-build).** Takes a test-experiment in JS format, adds the PsychoJS library, and creates an index.html.
 * [Creating a new WebdriverIO test](Creating-a-new-WebdriverIO-test)
   * [Creating a new test experiment](Creating-a-new-test-experiment)
   * [Creating a new test bot](Creating-a-new-test-bot)
