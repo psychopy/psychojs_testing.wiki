@@ -13,9 +13,3 @@ To get started, see this existing test: [tests/wdio/wdio_img](https://github.com
 * The first routine of your experiment should wait for a click before continuing. This allows the test-script to wait for any notifications to disappear after the experiment entered full-screen mode. I recommend to present text in the first routine that explains what your experiment should do, so that your experiment can also easily be tested manually. 
 * You can inform your testing script that it should do something via the data-report attribute of the document body. To achieve this, add code components that execute JS statements like this one: `document.body.setAttribute('data-report', 'intro_trial');`
 * Any graphics that you'd like to check via a visual regression test should be surrounded by a red rectangle; give it fill color `$[1,-1,-1]`
-
-# Compiling your test experiment from psyexp to JS
-You can compile your experiment via the PsychoPy Builder. For bulk compilation of multiple experiments, see [Compiling the test experiments from psyexp to JS](Compiling-the-test-experiments-from-psyexp-to-JS).
-
-# Deploying your test experiment
-For deploying your experiment with a build of the PsychoJS library, see [Deploying the test experiments with a PsychoJS build](Deploying-the-test-experiments-with-a-PsychoJS-build).
