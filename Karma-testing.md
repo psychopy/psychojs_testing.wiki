@@ -42,7 +42,7 @@ Run a Karma test with the following settings:
 * Use test1 as name for the testrun
 * Upload the testlogs to the PsychoPy staging server, where they will be available at `https://staging.psychopy.org/report/<branch>/test1/e2e_img`
 
-`node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs --server bs --label unit_randomization --branch thomas --platform *Windows*10* --testrun test1 --uploadReport`
+`node scripts/cli/runkarma.cjs start scripts/shared/karma.conf.cjs --server bs --label unit_randomization --branch thomas --platform *Windows*10* --testrun test1 --uploadResults`
 
 
 # Issues and notes
