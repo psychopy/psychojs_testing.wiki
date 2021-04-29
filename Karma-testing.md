@@ -3,13 +3,15 @@ _[Home](Home) - Karma testing_
 ***
 
 # Creating a Karma test
-Each Karma test should be in a separate subdirectory that contains two files: (for an example, see [tests/karma_formattedString](../tree/master/tests/karma_formattedString)):
+Each Karma test should be in a separate subdirectory that contains two files:
 1. A testscript that performs a set of tests of the PsychoJS library.
 3. A [test configuration file](Test-configuration-file) that describes your test.
 
 Inside of your testscript, you've got the following features at your disposal:
 * Any of the PsychoJS modules for importing.
 * The [jasmine API](https://jasmine.github.io/api/edge/global) for making assertions.
+
+For an example see [tests/karma_formattedString](../tree/master/tests/karma_formattedString).
 
 # Running a Karma test
 A Karma testrun can be started via the command below, with a set of [CLI options (or environment variables)](Testrun-CLI-options) for configuring the testrun. Additionally, there are a couple of CLI options provided by Karma itself. A handy one is `--no-single-run`, which keeps the browser window open, thus allowing you to debug your unit tests. For an overview of karma's CLI options, run: `karma start --help`
