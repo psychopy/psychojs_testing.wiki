@@ -5,7 +5,7 @@ _[Home](Home) - [Test organization](Home#test-organization) - Platform subset li
 The table below shows the platforms that tests are run on when `--subset` is enabled, followed by a table of all available platforms.
 * To find out how to enable subset in a testrun, see [Testrun CLI options](Testrun-CLI-options)
 * For the format describing the platforms, see [Platform naming scheme](Platform-naming-scheme)
-* In the list below, a browser version number in the Platform name (such as `90.0` in  `Windows_7_chrome_90.0`) refers to the most recent stable version of that web browser when the table was generated. During test execution, the latest stable browser version at that moment will be selected.
+* A browser version number in the Platform name (such as `90.0` in  `Windows_7_chrome_90.0`) refers to the most recent stable version of that web browser when the table was generated. During test execution, the latest stable browser version at that moment will be selected.
 
 # Platforms belonging to subset
 
