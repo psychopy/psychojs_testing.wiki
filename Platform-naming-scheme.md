@@ -2,7 +2,7 @@ _[Home](Home) - [Test organization](Home#test-organization)- Platform naming sch
 
 ***
 
-Device capabilities can be obtained during a test run by accessing `browser.capabilities`. However, this doesn't consistently return all the capabilities that we would like to log. Hence, we added a custom command `browser.getPlatformName()`. 
+Device capabilities can be obtained during a test run by accessing `browser.capabilities`. However, this doesn't consistently return all the capabilities that we would like to log. Hence, we added a custom command `browser.getPlatformName()`. For a list of platforms that can be selected on Browserstack see the [Platform list](Platform-list).
 
 The format of platform depends on whether the test is run via a local Selenium server/testrunner, or via Browserstack: 
    - **Local Selenium server** `local_local_<browserName>_local`. For example: `local_local_Chrome_local`

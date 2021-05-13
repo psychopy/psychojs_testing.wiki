@@ -16,7 +16,7 @@ Name | wdio | karma | Description
 `--branch` | ? | ? | Branch is part of the build/directory name used to [organize test logs](Organization-of-test-logs) on BrowserStack and stager, and branch is part of the default URL where a WebdriverIO test looks for test experiments on the staging server. Required if `--uploadResults`, `--server bs` or `--url stager`. Can be any string, but characters that are not letters, numbers, dots, and underscores, are filtered out. Alternatively, branch can be specified via `GITHUB_REF` environment variable.
 `--platform` | ? | ? | [Platforms](Platform-naming-scheme) to run tests on. Can be any string with `*` and `.` wildcards. Required if `--server bs`.
 `--uploadResults` | - | - | Upload test logs to PsychoPy's stager. Disabled by default; add this CLI option to enable. *The `--uploadResults` option requires features only available to the PsychoPy/PsychoJS team* 
-`--subset` | - | - | Only run the tests on a subset of [pre-specified platforms](Platform-subset-list). Disabled by default; add this CLI option to enable
+`--subset` | - | - | Only run the tests on a subset of [pre-specified platforms](Platform-list). Disabled by default; add this CLI option to enable
 `--testrun` | - | - | Testrun is part of the build/directory name used to [organize logs](Organization-of-test-logs) on BrowserStack and stager. By default testrun has the same value as label. Can be any string, but characters that are not letters, numbers, dots, and underscores, are filtered out.
 
 Notes:

@@ -31,7 +31,7 @@ WebdriverIO testing of PsychoJS consists of robots operating web-browsers to par
 * **[Testrun CLI options](Testrun-CLI-options).** How to configure a Karma/WebdriverIO testrun
 * **[Test configuration file](Test-configuration-file).** How a test is described
 * **[Platform naming scheme](Platform-naming-scheme).** How to specify a particular platform to run your tests on
-* **[Platform subset list](Platform-subset-list).** A list of platforms for a shortened test (`--subset`)
+* **[Platform subset list](Platform-list).** A list of platforms for a shortened test (`--subset`)
 * **[Organization of test logs](Organization-of-test-logs).** How the test logs are structured
 
 ## [Github Workflows](wiki/Github-Workflows)

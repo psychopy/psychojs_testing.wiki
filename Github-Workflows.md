@@ -11,7 +11,7 @@ See [Compiling the test experiments from psyexp to JS](Compiling-the-test-experi
 # E2e test selected_devices
 This workflow:
 1. [Deploys the test experiments]((Deploying-the-test-experiments-with-a-PsychoJS-build)) with a build of a branch/tag/PR of the PsychoJS library to the stager.
-2. [Runs all tests](Overview-of-e2e-tests) via BrowserStack on a [subset of platforms](Platform-subset-list), uploading [test logs](Organization-of-e2e-test-logs) to the stager. The logs can be identified as follows:
+2. [Runs all tests](Overview-of-e2e-tests) via BrowserStack on a [subset of platforms](Platform-list), uploading [test logs](Organization-of-e2e-test-logs) to the stager. The logs can be identified as follows:
     * As **branch** the current branch/tag/PR of the PsychoJS library
     * As **testrun** `selected_devices`
     * As **test** `all tests`
