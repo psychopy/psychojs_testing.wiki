@@ -28,6 +28,7 @@ WebdriverIO testing of PsychoJS consists of robots operating web-browsers to par
 * **[Technology and design of PsychoJS WebdriverIO tests](Technology-and-design-of-PsychoJS-WebdriverIO-tests).** Learn about the nuts and bolts of using WebdriverIO to test PsychoJS.
 
 ## Test organization
+* **[Overview of tests](wiki/Overview-of-tests).** An overview of available tests.
 * **[Testrun CLI options](Testrun-CLI-options).** How to configure a Karma/WebdriverIO testrun
 * **[Test configuration file](Test-configuration-file).** How a test is described
 * **[Platform naming scheme](Platform-naming-scheme).** How to specify a particular platform to run your tests on
@@ -36,6 +37,3 @@ WebdriverIO testing of PsychoJS consists of robots operating web-browsers to par
 
 ## [Github Workflows](wiki/Github-Workflows)
 About running tests via GitHub virtual machines.
-
-## [Overview of tests](wiki/Overview-of-tests)
-An overview of available tests.
