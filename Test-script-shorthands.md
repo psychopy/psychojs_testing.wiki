@@ -3,7 +3,9 @@ _[Home](Home) - Test script shorthands_
 ***
 
 # Overview
-The command below compiles the PsychoJS library, deploy test experiments (insofar required), and run the tests, all in one go. It can be configured via [Testrun CLI options](Testrun-CLI-options) as well as [`--uploadExperiments`](Deploying-the-test-experiments-with-a-PsychoJS-build).
+The command below compiles the PsychoJS library, deploy test experiments (insofar required), and run the tests, all in one go. It can be configured via [Testrun CLI options](Testrun-CLI-options), the [deployExperiments CLI options](Deploying-the-test-experiments-with-a-PsychoJS-build), and these CLI options:
+* `--skiptests` Only build and deploy, but don't run any tests
+* `--beep` Play a beep when the command had finished
 
 `node test.cjs`
 
