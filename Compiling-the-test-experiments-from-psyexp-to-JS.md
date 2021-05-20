@@ -8,6 +8,8 @@ To compile an experiment from psyexp to JS, run the following command::
 
 * The compiled experiments will be available in `./compiled_experiments/`
 * To only compile experiments that are associated with a particular label, specify a value for the [label CLI option](Testrun-CLI-options]
+* By default, if a test requires the calibration experiment, the calibration experiment will be compiled as well. You can disable this via `--nocalibration`
+
 
 # Examples
 
