@@ -2,10 +2,13 @@ _[Home](Home) - Test script shorthands_
 
 ***
 
-# Overview
+# Shorthands for automated testing
 The command below compiles the PsychoJS library, deploy test experiments (insofar required), and run the tests, all in one go. It can be configured via [Testrun CLI options](Testrun-CLI-options), the [deployExperiments CLI options](Deploying-the-test-experiments-with-a-PsychoJS-build), and these CLI options:
-* `--skiptests` Only build and deploy, but don't run any tests
-* `--beep` Play a beep when the command had finished
+* `--compile` Also compile the test-experiments before deploying them
+* `--nocss` Don't build the CSS parts of the PsychoJS library
+* `--nojs` Don't build the JS of the PsychoJS library
+* `--notests` Don't run any tests
+* `--beep` Play a beep when the command has finished
 
 `node test.cjs`
 
@@ -44,4 +47,20 @@ Run a test with the following settings:
 * Upload the testlogs to the PsychoPy staging server, where they will be available at `https://staging.psychopy.org/report_wdio/thomas/my_testrun/` and `https://staging.psychopy.org/report_karma/thomas/my_testrun/`
 
 `node test.cjs --platform * --subset --server bs --branch thomas --testrun my_testrun --url stager --uploadExperiments --uploadResults --label all`
+
+# Shorthands for automated building
+## On a change in PsychoJS, build its JS part, and deploy a test-experiment
+The command below watches the `src/` directory in the PsychoJS repo for any changes. If a change occurs, it builds the JS part of PsychoJS, deploys the experiment with label `wdio_img`, and plays two beeps when done.
+
+`npm run watch_psychojs_js wdio_img`
+
+## On a change in PsychoJS, build its CSS part, and deploy a test-experiment
+The command below watches the `src/` directory in the PsychoJS repo for any changes. If a change occurs, it builds the CSS part of PsychoJS, deploys the experiment with label `wdio_img`, and plays two beeps when done.
+
+`npm run watch_psychojs_css wdio_img`
+
+## On a change in a test-experiment, compile and deploy it with the PsychoJS library
+The command below watches the `tests/` directory in the psychojs_testing repo for any changes. If a change occurs, it compiles and deploys the experiment with label `wdio_img`, and plays two beeps when done.
+
+`npm run watch_experiment wdio_img`
 
