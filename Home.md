@@ -34,6 +34,7 @@ WebdriverIO testing of PsychoJS consists of robots operating web-browsers to par
 * **[Platform naming scheme](Platform-naming-scheme).** How to specify a particular platform to run your tests on
 * **[Platform list](Platform-list).** A list of platforms available to test on via BrowserStack
 * **[Organization of test logs](Organization-of-test-logs).** How the test logs are structured
+* **[Maintenance guides](Maintenance-guides).** Pointers for common psychojs_testing maintenance scenarios
 
 ## [Github Workflows](wiki/Github-Workflows)
 About running tests via GitHub virtual machines.
