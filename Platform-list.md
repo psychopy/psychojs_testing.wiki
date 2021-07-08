@@ -1,4 +1,4 @@
-_[Home](Home) - [Test organization](Home#test-organization) - Platform subset list_
+_[Home](Home) - [Test organization](Home#test-organization) - Platform list_
 
 ***
 
