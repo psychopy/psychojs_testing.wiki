@@ -49,6 +49,16 @@ Run a test with the following settings:
 `node test.cjs --platform * --subset --server bs --branch thomas --testrun my_testrun --url stager --uploadExperiments --uploadResults --label all`
 
 # Shorthands for automated building
+The shorthands below automatically build and deploy a test-experiment when something changes to PsychoPy, PsychoJS, or the test-experiment itself. 
+
+## On a change in PsychoPy, PsychoJS, or the test-experiment, rebuild the library, compile the test-experiment, and deploy it
+The command below watches the directories below for changes. If a change occurs, it builds both the JS and CSS part of PsychoJS, and compiles and deployes the experiment with label `wdio_img`. Note that this command is comprehensive, but also relatively slow. The other commands in this section are faster, because they only watch for specific parts of PsychoPy, PsychoJS, and a test-experiment, and then only perform the building steps required for reflecting that change.
+* `src/` directory in the PsychoJS repo 
+* `psychopy/` directory in the PsychoPy repo 
+* `tests/` directory in the psychojs_testing repo 
+
+`npm run watch_all wdio_img`
+
 ## On a change in PsychoJS, build its JS part, and deploy a test-experiment
 The command below watches the `src/` directory in the PsychoJS repo for any changes. If a change occurs, it builds the JS part of PsychoJS, deploys the experiment with label `wdio_img`, and plays two beeps when done.
 
@@ -63,4 +73,10 @@ The command below watches the `src/` directory in the PsychoJS repo for any chan
 The command below watches the `tests/` directory in the psychojs_testing repo for any changes. If a change occurs, it compiles and deploys the experiment with label `wdio_img`, and plays two beeps when done.
 
 `npm run watch_experiment wdio_img`
+
+## On a change in PsychoPy, compile and deploy a test-experiment
+The command below watches the `psychopy/` directory in the PsychoPy repo for any changes. If a change occurs, it compiles and deploys the experiment with label `wdio_img`, and plays two beeps when done.
+
+`npm run watch_psychopy wdio_img`
+
 
