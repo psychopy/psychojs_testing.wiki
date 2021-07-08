@@ -1,4 +1,4 @@
-_[Home](Home) - [Test organization](Home#test-organization) - Organization of test logs_
+_[Home](Home) - [Test organization](Home#test-organization) - Maintenance guides_
 
 ***
 
