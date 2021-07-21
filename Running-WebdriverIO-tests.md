@@ -23,7 +23,7 @@ Run the tests associated with label "wdio_img", via a local Selenium server. Exp
 
 Run all tests via BrowserStack, on all platforms supported by BrowserStack, with branch having the value "thomas". Experiments are assumed to be hosted on Pavlovia, so their URLs are obtained via the `pavlovia_url` property of the [Test configuration file](Test-configuration-file) of each test.  
 
-`npx wdio script/shared/wdio.conf.cjs --server bs --url pavlovia --label * --branch thomas --platform *`
+`npx wdio scripts/shared/wdio.conf.cjs --server bs --url pavlovia --label * --branch thomas --platform *`
 
 ## Example 4
 *This example requires features only available to the PsychoPy/PsychoJS team* 
