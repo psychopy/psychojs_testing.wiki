@@ -37,16 +37,16 @@ This use case also has a "super-shorthand command":
 
 Run a test with the following settings:
 * Compile the PsychoJS library
-* Deploy the test-experiments that match the label "all" to the stager
+* Deploy the test-experiments that match the label "full" to the stager
 * Use BrowserStack as Selenium/Appium server
 * Use the stager as web-server (with experiments hosted at the URL `https://staging.psychopy.org/experiments/<branch>/{{experiment}}`)
-* Run tests that match the label "all"
+* Run tests that match the label "full"
 * Use thomas as name for the branch
 * Use my_testrun as name for the testrun
 * Run the tests on each platform that is part of the platform subset
 * Upload the testlogs to the PsychoPy staging server, where they will be available at `https://staging.psychopy.org/report_wdio/thomas/my_testrun/` and `https://staging.psychopy.org/report_karma/thomas/my_testrun/`
 
-`node test.cjs --platform * --subset --server bs --branch thomas --testrun my_testrun --url stager --uploadExperiments --uploadResults --label all`
+`node test.cjs --platform * --subset --server bs --branch thomas --testrun my_testrun --url stager --uploadExperiments --uploadResults --label full`
 
 # Shorthands for automated building
 The shorthands below automatically build and deploy a test-experiment when something changes to PsychoPy, PsychoJS, or the test-experiment itself. 
