@@ -4,7 +4,7 @@ _Home_
 
 # Table of contents
 
-## [Installation](Installation)
+## [Installation](wiki/Installation)
 Step-by-step guide for installing psychojs_testing and associated repos.
 
 ## [Test script shorthands](wiki/Test-script-shorthands)
